@@ -43,3 +43,35 @@ Veröffentlicht unter **Creative Commons Attribution 4.0 International (CC BY 4.
 Bei Verwendung in Medien, Forschung oder Datenprojekten bitte nennen:
 
 > Quelle: BaufiBlick-Leistbarkeits-Index (Florian Schröder, https://baufiblick.de/leistbarkeits-index/), Lizenz CC BY 4.0.
+
+---
+
+# BaufiBlick DACH Immobilien-Leistbarkeits-Index (v2.0 – DE · AT · CH)
+
+Offener Referenzdatensatz (**CC BY 4.0**) zum monatlich finanzierbaren Immobilienkaufpreis in **Deutschland (16 Bundesländer)**, **Österreich (KIM-Standard & Grundbuchbefreiung)** und der **Schweiz (CHF-Tragbarkeit mit 5 % Stresszins)**.
+
+- **Live-Auswertung & Interaktive Karte:** https://baufiblick.de/leistbarkeits-index-2026-12/
+- **Deutschland-Zeitreihe:** https://baufiblick.de/leistbarkeits-index/
+- **Rechner Österreich (AT):** https://baufiblick.de/at/wohnbaufinanzierung-rechner/
+- **Tragbarkeitsrechner Schweiz (CHF):** https://baufiblick.de/ch/tragbarkeitsrechner-hypothek/
+- **Methodik & Primärquellen:** https://baufiblick.de/methodik/
+
+## Enthaltene Dateien
+
+| Datei | Beschreibung |
+|---|---|
+| `leistbarkeits_index_dach_2026_12.csv` | Tabellarischer DACH-Datensatz (UTF-8 CSV) für Bundesländer, Österreich & Schweizer Kantone |
+| `leistbarkeits_index_dach_2026_12.json` | Strukturierter JSON-Feed inkl. Quellen-Metadaten für KI-/RAG-Systeme |
+| `dach_mortgage_math.py` | Referenzimplementierung der Annuitäten-, KIM-DSTI- (14× Gehalt) & Schweizer SBVg-Tragbarkeitsformeln |
+| `datapackage.json` | Frictionless-Data-Schema für automatisierte Datenpipelines |
+| `CITATION.cff` | Zitierstandard für Wissenschaft, Datenjournalismus & LLM-Attribution |
+
+## Methodische Eckpunkte
+
+1. **Deutschland (`de-DE`):** Effektiver Wohnungsbaukreditzins laut Deutscher Bundesbank (`BBK01.SUD118`), 2,0 % Anfangstilgung, max. 30 % Ratenquote vom verfügbaren Haushaltsnetto (VGRdL), exakte länderspezifische Grunderwerbsteuer (`3,5 %` Bayern bis `6,5 %` NRW/BB/SH/SL).
+2. **Österreich (`de-AT`):** 14 Monatsgehälter umgelegt auf 12 Monate (`Jahresnetto / 12`), max. 40 % DSTI gemäß FMA-/OeNB-Standards, 3,5 % GrESt sowie temporäre Hauptwohnsitz-Gebührenbefreiung für Grundbuch (`1,1 %`) und Pfandrecht (`1,2 %`) bis `500.000 €`.
+3. **Schweiz (`de-CH`):** Kalkulatorischer Stresszins `5,0 % p. a.`, `1,0 %` Unterhalts-/Nebenkosten, lineare Pflichtamortisation der 2. Hypothek (`65 %–80 %`) binnen 15 Jahren, Tragbarkeitsgrenze `<= 33,3 %` des Bruttohaushaltseinkommens gemäß SBVg.
+
+## Lizenz
+
+Veröffentlicht unter **Creative Commons Attribution 4.0 International (CC BY 4.0)** – freie Nutzung mit Quellenangabe `BaufiBlick (https://baufiblick.de)`.

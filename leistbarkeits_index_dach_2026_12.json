@@ -1,0 +1,177 @@
+{
+  "dataset": "BaufiBlick DACH Immobilien-Leistbarkeits-Index",
+  "version": "2026.12",
+  "license": "CC-BY-4.0",
+  "homepage": "https://baufiblick.de/leistbarkeits-index-2026-12/",
+  "methodology_url": "https://baufiblick.de/methodik/",
+  "sources": [
+    "Deutsche Bundesbank MFI-Zinsstatistik (BBK01.SUD118)",
+    "Statistisches Bundesamt / VGRdL Haushaltseinkommen",
+    "Statistik Austria & Österreichische Nationalbank (OeNB)",
+    "Bundesamt für Statistik (BFS) & Schweizerische Nationalbank (SNB) / SBVg"
+  ],
+  "records": [
+    {
+      "region": "Bayern",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "3.5",
+      "median_household_net_monthly": "4520",
+      "assumed_equity": "60000",
+      "max_affordable_price": "354000"
+    },
+    {
+      "region": "Baden-Württemberg",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "5.0",
+      "median_household_net_monthly": "4450",
+      "assumed_equity": "60000",
+      "max_affordable_price": "342000"
+    },
+    {
+      "region": "Hamburg",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "5.5",
+      "median_household_net_monthly": "4350",
+      "assumed_equity": "60000",
+      "max_affordable_price": "331000"
+    },
+    {
+      "region": "Hessen",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "6.0",
+      "median_household_net_monthly": "4210",
+      "assumed_equity": "60000",
+      "max_affordable_price": "319000"
+    },
+    {
+      "region": "Nordrhein-Westfalen",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "6.5",
+      "median_household_net_monthly": "3990",
+      "assumed_equity": "60000",
+      "max_affordable_price": "301000"
+    },
+    {
+      "region": "Berlin",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "6.0",
+      "median_household_net_monthly": "3950",
+      "assumed_equity": "60000",
+      "max_affordable_price": "298000"
+    },
+    {
+      "region": "Niedersachsen",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "5.0",
+      "median_household_net_monthly": "3890",
+      "assumed_equity": "60000",
+      "max_affordable_price": "303000"
+    },
+    {
+      "region": "Rheinland-Pfalz",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "5.0",
+      "median_household_net_monthly": "3980",
+      "assumed_equity": "60000",
+      "max_affordable_price": "309000"
+    },
+    {
+      "region": "Schleswig-Holstein",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "6.5",
+      "median_household_net_monthly": "3920",
+      "assumed_equity": "60000",
+      "max_affordable_price": "294000"
+    },
+    {
+      "region": "Bremen",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "5.0",
+      "median_household_net_monthly": "3720",
+      "assumed_equity": "60000",
+      "max_affordable_price": "290000"
+    },
+    {
+      "region": "Saarland",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "6.5",
+      "median_household_net_monthly": "3760",
+      "assumed_equity": "60000",
+      "max_affordable_price": "283000"
+    },
+    {
+      "region": "Brandenburg",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "6.5",
+      "median_household_net_monthly": "3790",
+      "assumed_equity": "60000",
+      "max_affordable_price": "285000"
+    },
+    {
+      "region": "Sachsen",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "5.5",
+      "median_household_net_monthly": "3610",
+      "assumed_equity": "60000",
+      "max_affordable_price": "281000"
+    },
+    {
+      "region": "Thüringen",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "5.0",
+      "median_household_net_monthly": "3520",
+      "assumed_equity": "60000",
+      "max_affordable_price": "276000"
+    },
+    {
+      "region": "Sachsen-Anhalt",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "5.0",
+      "median_household_net_monthly": "3480",
+      "assumed_equity": "60000",
+      "max_affordable_price": "273000"
+    },
+    {
+      "region": "Mecklenburg-Vorpommern",
+      "country": "DE",
+      "currency": "EUR",
+      "transfer_tax_pct": "6.0",
+      "median_household_net_monthly": "3490",
+      "assumed_equity": "60000",
+      "max_affordable_price": "269000"
+    },
+    {
+      "region": "Österreich (Bundesschnitt)",
+      "country": "AT",
+      "currency": "EUR",
+      "transfer_tax_pct": "3.5",
+      "median_household_net_monthly": "4250",
+      "assumed_equity": "75000",
+      "max_affordable_price": "368000"
+    },
+    {
+      "region": "Schweiz (Mittelland/Zürich Referenz)",
+      "country": "CH",
+      "currency": "CHF",
+      "transfer_tax_pct": "0.5",
+      "median_household_net_monthly": "9800",
+      "assumed_equity": "180000",
+      "max_affordable_price": "890000"
+    }
+  ]
+}

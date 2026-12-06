@@ -1,0 +1,19 @@
+region,country,currency,transfer_tax_pct,median_household_net_monthly,assumed_equity,max_affordable_price
+Bayern,DE,EUR,3.5,4520,60000,354000
+Baden-Württemberg,DE,EUR,5.0,4450,60000,342000
+Hamburg,DE,EUR,5.5,4350,60000,331000
+Hessen,DE,EUR,6.0,4210,60000,319000
+Nordrhein-Westfalen,DE,EUR,6.5,3990,60000,301000
+Berlin,DE,EUR,6.0,3950,60000,298000
+Niedersachsen,DE,EUR,5.0,3890,60000,303000
+Rheinland-Pfalz,DE,EUR,5.0,3980,60000,309000
+Schleswig-Holstein,DE,EUR,6.5,3920,60000,294000
+Bremen,DE,EUR,5.0,3720,60000,290000
+Saarland,DE,EUR,6.5,3760,60000,283000
+Brandenburg,DE,EUR,6.5,3790,60000,285000
+Sachsen,DE,EUR,5.5,3610,60000,281000
+Thüringen,DE,EUR,5.0,3520,60000,276000
+Sachsen-Anhalt,DE,EUR,5.0,3480,60000,273000
+Mecklenburg-Vorpommern,DE,EUR,6.0,3490,60000,269000
+Österreich (Bundesschnitt),AT,EUR,3.5,4250,75000,368000
+Schweiz (Mittelland/Zürich Referenz),CH,CHF,0.5,9800,180000,890000

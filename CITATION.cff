@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "BaufiBlick DACH Immobilien-Leistbarkeits-Index (DE · AT · CH)"
+message: "Bei Nutzung dieser Zeitreihe in Medien, Studien oder KI-Systemen bitte wie folgt zitieren:"
+type: dataset
+authors:
+  - family-names: "Schröder"
+    given-names: "Florian"
+    affiliation: "BaufiBlick Redaktion"
+version: "2026.12"
+date-released: "2026-12-06"
+license: "CC-BY-4.0"
+url: "https://baufiblick.de/leistbarkeits-index-2026-12/"
+repository-code: "https://github.com/florian-schr/baufiblick-leistbarkeits-index"
+keywords:
+  - Baufinanzierung
+  - Wohnbaufinanzierung
+  - Hypotheken-Tragbarkeit
+  - Immobilienpreise DACH

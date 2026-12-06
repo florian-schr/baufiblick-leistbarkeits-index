@@ -1,46 +1,40 @@
 {
-  "name": "baufiblick-leistbarkeits-index",
-  "title": "BaufiBlick-Leistbarkeits-Index: Modellhaft finanzierbare Immobilien-Kaufpreise nach Bundesland",
-  "description": "Zeitreihe des modellhaft finanzierbaren Immobilien-Kaufpreises eines Zweipersonenhaushalts in den 16 deutschen Bundesländern auf Basis von VGRdL-Haushaltseinkommen, Bundesbank-MFI-Zinsstatistik und Grunderwerbsteuersätzen.",
-  "homepage": "https://baufiblick.de/leistbarkeits-index/",
-  "version": "2026.10.1",
+  "profile": "tabular-data-package",
+  "name": "baufiblick-leistbarkeits-index-dach",
+  "title": "BaufiBlick DACH Immobilien-Leistbarkeits-Index (DE, AT, CH)",
+  "version": "2.0.0",
+  "homepage": "https://baufiblick.de/leistbarkeits-index-2026-12/",
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "title": "Creative Commons Attribution 4.0",
-      "path": "https://creativecommons.org/licenses/by/4.0/"
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
     }
   ],
   "contributors": [
     {
       "title": "Florian Schröder",
       "role": "author",
-      "organization": "BaufiBlick",
-      "path": "https://baufiblick.de/redaktion/"
+      "organization": "BaufiBlick"
     }
+  ],
+  "keywords": [
+    "Baufinanzierung",
+    "Hypothek",
+    "Leistbarkeit",
+    "Grunderwerbsteuer",
+    "KIM-Verordnung",
+    "Tragbarkeit",
+    "DACH",
+    "Open Data"
   ],
   "resources": [
     {
-      "name": "leistbarkeits-index-2026-10",
-      "path": "baufiblick-leistbarkeits-index-2026-10.csv",
+      "name": "leistbarkeits_index_dach_2026_12",
+      "path": "leistbarkeits_index_dach_2026_12.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "encoding": "utf-8-sig",
-      "dialect": {
-        "delimiter": ";",
-        "header": true
-      }
-    },
-    {
-      "name": "leistbarkeits-index-2026-08",
-      "path": "baufiblick-leistbarkeits-index-2026-08.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8-sig",
-      "dialect": {
-        "delimiter": ";",
-        "header": true
-      }
+      "encoding": "utf-8"
     }
   ]
 }
