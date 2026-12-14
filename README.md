@@ -75,3 +75,11 @@ Offener Referenzdatensatz (**CC BY 4.0**) zum monatlich finanzierbaren Immobilie
 ## Lizenz
 
 Veröffentlicht unter **Creative Commons Attribution 4.0 International (CC BY 4.0)** – freie Nutzung mit Quellenangabe `BaufiBlick (https://baufiblick.de)`.
+
+## Neu veröffentlicht: Ausgabe Januar / Q1 2027 (`leistbarkeits_index_dach_2027_01`)
+
+- **Live-Report Q1/2027:** https://baufiblick.de/leistbarkeits-index-2027-01/
+- **DACH Mieten-oder-Kaufen-Rechner 2027 (€ / CHF):** https://baufiblick.de/mieten-oder-kaufen-rechner-vergleich-2027/
+- **Bauzinsen Prognose 2027 (DE · AT · CH):** https://baufiblick.de/bauzinsen-prognose-2027-ezb-pfandbriefrenditen-saron/
+- **Österreich Grundbuchbefreiung bis 500.000 €:** https://baufiblick.de/at/grundbuchgebuehren-befreiung-oesterreich-wohnbau-paket/
+- **Schweiz Eigenmietwert-Reform 2027:** https://baufiblick.de/ch/eigenmietwert-abschaffung-hypothek-schweiz-2027/

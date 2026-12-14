@@ -1,34 +1,31 @@
 {
   "profile": "tabular-data-package",
-  "name": "baufiblick-leistbarkeits-index-dach",
-  "title": "BaufiBlick DACH Immobilien-Leistbarkeits-Index (DE, AT, CH)",
-  "version": "2.0.0",
-  "homepage": "https://baufiblick.de/leistbarkeits-index-2026-12/",
+  "name": "baufiblick-leistbarkeits-index",
+  "title": "BaufiBlick — DACH Immobilien-Leistbarkeits-Index (DE, AT, CH)",
+  "version": "2027.01",
+  "homepage": "https://baufiblick.de/leistbarkeits-index-2027-01/",
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "path": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "Creative Commons Attribution 4.0"
-    }
-  ],
-  "contributors": [
-    {
-      "title": "Florian Schröder",
-      "role": "author",
-      "organization": "BaufiBlick"
+      "path": "https://creativecommons.org/licenses/by/4.0/"
     }
   ],
   "keywords": [
+    "BaufiBlick",
     "Baufinanzierung",
     "Hypothek",
-    "Leistbarkeit",
-    "Grunderwerbsteuer",
-    "KIM-Verordnung",
-    "Tragbarkeit",
-    "DACH",
-    "Open Data"
+    "Leistbarkeits-Index",
+    "Mieten oder Kaufen",
+    "DACH"
   ],
   "resources": [
+    {
+      "name": "leistbarkeits_index_dach_2027_01",
+      "path": "leistbarkeits_index_dach_2027_01.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
     {
       "name": "leistbarkeits_index_dach_2026_12",
       "path": "leistbarkeits_index_dach_2026_12.csv",

@@ -1,0 +1,26 @@
+region,country,currency,transfer_tax_pct,median_household_net_monthly,assumed_equity,max_affordable_price
+Bayern,DE,EUR,3.5,4560,65000,362000
+Baden-Württemberg,DE,EUR,5.0,4490,65000,350000
+Hamburg,DE,EUR,5.5,4390,65000,339000
+Hessen,DE,EUR,6.0,4250,65000,327000
+Nordrhein-Westfalen,DE,EUR,6.5,4030,65000,309000
+Berlin,DE,EUR,6.0,3990,65000,306000
+Rheinland-Pfalz,DE,EUR,5.0,4020,65000,317000
+Niedersachsen,DE,EUR,5.0,3930,65000,311000
+Schleswig-Holstein,DE,EUR,6.5,3960,65000,302000
+Bremen,DE,EUR,5.0,3760,65000,298000
+Brandenburg,DE,EUR,6.5,3830,65000,293000
+Saarland,DE,EUR,6.5,3800,65000,291000
+Sachsen,DE,EUR,5.5,3650,65000,289000
+Thüringen,DE,EUR,5.0,3560,65000,284000
+Sachsen-Anhalt,DE,EUR,5.0,3520,65000,281000
+Mecklenburg-Vorpommern,DE,EUR,6.0,3530,65000,277000
+Österreich (Bundesschnitt · Gebührenbefreiung <=500k),AT,EUR,3.5,4310,78000,381000
+Wien (AT),AT,EUR,3.5,4180,82000,375000
+Salzburg (AT),AT,EUR,3.5,4390,85000,392000
+Graz / Steiermark (AT),AT,EUR,3.5,4210,75000,371000
+Linz / Oberösterreich (AT),AT,EUR,3.5,4420,80000,390000
+Zürich (CH · 5 % Stresszins Tragbarkeit),CH,CHF,0.5,10200,195000,925000
+Bern (CH · Handänderungssteuer Freibetrag 800k),CH,CHF,1.8,9450,180000,855000
+Basel-Stadt (CH),CH,CHF,1.5,9600,185000,870000
+Luzern (CH),CH,CHF,1.5,9500,180000,860000
